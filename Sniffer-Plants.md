@@ -1,4 +1,4 @@
-Every new plant the sniffer digs up. If you're looking for the corrupted counterparts visit the **Corrupted Transformations** page
+Every new plant the sniffer digs up. If you're looking for the corrupted counterparts visit the **Corruption** page
 
 All plants are non-solid blocks and have equal chances of being dug up.
 

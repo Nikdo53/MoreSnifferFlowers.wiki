@@ -20,8 +20,7 @@ Amber blocks can be mined to drop one of many items (see [Amber and Garnet block
 
 ![amber_shard](https://github.com/user-attachments/assets/db22e095-d386-4838-8458-3e48005af46e) - Amber Shard
 ![aroma_armor_trim_smithing_template](https://github.com/user-attachments/assets/abb2478e-5952-4499-9468-9549fdd2b739) - Aroma Armor Trim
-![dragonfly](https://github.com/user-attachments/assets/fe73d0b5-e600-4562-b1a8-e8c9c841760d) - Dragonfly, a throwable item giving levitation on hit
-
+![dragonfly](https://github.com/user-attachments/assets/fe73d0b5-e600-4562-b1a8-e8c9c841760d) - [Dragonfly](https://github.com/AbraXator/MoreSnifferFlowers/wiki/Amber-and-Garnet-blocks#dragonfly)
 
 
 Added in 1.1

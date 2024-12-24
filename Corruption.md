@@ -15,6 +15,8 @@ Only obtainable trough corrupted boblings. Ignores and destroys any block in its
 ## Corrupted Sludge
 Currently the only way of obtaining corrupted slime, has a range of 16 blocks in a sphere shape around itself. If a player breaks a block from the corrupted tree, every corrupted sludge shoots some corrupted slime in a random direction (1 for leaves, 1-5 for logs). When in range, transforms any corruptable player-placed block into its transformed counterpart (full default list below). Drops 8 - 12 corrupted slime balls when broken without silktouch. Can shoot a anywhere between 16 and 32 corrupted slime balls, after which explodes and shoots ~10 more simultaneously. 
 
+<img src="https://github.com/user-attachments/assets/12463a90-b834-4c91-9233-3413e6db2ec1" alt="Corrupted Sludge" width="200"/> - Corrupted Sludge ![Corrupted Slime Ball](https://github.com/user-attachments/assets/501e664c-65df-4db7-9af8-773351e6902b) - Corrupted Slime Ball
+
 ## Corrupted Slime Layer
 Works like snow, but has the ability to transform blocks underneath, fall down blocks, and decay by itself. Obtainable from corrupted sludge blocks or manually by throwing corrupted slime balls
 
@@ -30,7 +32,8 @@ Works like snow, but has the ability to transform blocks underneath, fall down b
 
 ### Garbush
 (from [Ambush](https://github.com/AbraXator/MoreSnifferFlowers/wiki/Sniffer-Plants#ambush)) produces Garnet blocks, albeit 2x slower than Ambush. Garnet is like Amber with a more combat / ore focused loottable (see [Amber and Garnet blocks](https://github.com/AbraXator/MoreSnifferFlowers/wiki/Amber-and-Garnet-blocks#garnet-loottable))
-<img src="https://github.com/user-attachments/assets/b7c5b9fc-ba5e-4ed5-8035-1ead1b3425e7" alt="Garbush" width="280"/> - Garbush <img src="https://github.com/user-attachments/assets/bb3f7600-a4df-4d83-8acf-7f12d47nba9f6" alt="Garnet Block" width="200"/> - Garnet Block
+<img src="https://github.com/user-attachments/assets/b7c5b9fc-ba5e-4ed5-8035-1ead1b3425e7" alt="Garbush" width="280"/> - Garbush 
+<img src="https://github.com/user-attachments/assets/4aa41104-ab51-414a-b8b9-07631f2f65d4" alt="Garnet Block" width="200"/> - Garnet Block
 ![garbush_seeds](https://github.com/user-attachments/assets/e4b9f694-c969-46fa-b162-9efe731c35be) - Garbush Seeds
 
 

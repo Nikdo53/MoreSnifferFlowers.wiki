@@ -3,7 +3,9 @@ Every new plant the sniffer digs up. If you're looking for the corrupted counter
 All plants are non-solid blocks and have equal chances of being dug up.
 
 # Dawnberry vine
-A light-emmiting block (level 1 at age 3 and level 3 at age 4) can be harvested for 1 berry at age 3 or for 2-3 berries at age 4. Can be placed on every side of any solid block. Originaly from the 1.20 leak that never got added. 
+A light-emmiting block (level 1 at age 3 and level 3 at age 4) can be harvested for 1 berry at age 3 or for 2-3 berries at age 4. Can be placed on every side of any solid block.
+(After 1.5) Can be fed to the sniffer. 
+Originally from the 1.20 leak that never got added. 
 
 <img src="https://github.com/user-attachments/assets/27d3984d-b0dd-47fc-8127-b6fc6645c240" alt="dawnberry_vine_growth_gif" width="280"/>             ![dawnberry-export](https://github.com/user-attachments/assets/32f9944a-da84-4ea5-8688-707b4e7e4283) - Dawnberry 
 ![dragonfly](https://github.com/user-attachments/assets/a681df2c-1638-4bf0-99c0-3bc6edf0de59) - Dawnberry Vine Seeds
@@ -36,7 +38,7 @@ A Rotatable, dyeable flower growing in a zig-zag pattern according to its Y coor
 Added in 1.2
 
 # Dyespria
-Has different propeties in block and item form
+Has different properties in block and item form
 ### As a block
 also called "Dyespria Plant". Plantable on grass or dirt blocks. At max age can be inserted a dye by right-clicking, the dye item is visible on top of the dyespria, but can be hidden using shears
 

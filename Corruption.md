@@ -54,7 +54,7 @@ Works like snow, but has the ability to transform blocks underneath, fall down b
 Other sniffer plants ( caulorflower, pitcher, torchflower ) will get their counterparts once we have ideas for caulorflower and use cases for the other two (hopefully update 1.6)
 
 ## Other block transformations
-These are editable by datapacks (see more in this page) The list below is the default:
+These are editable by datapacks ([see more in this page](https://github.com/AbraXator/MoreSnifferFlowers/wiki/For-Pack-Devs)) The list below is the default:
 
 <img src="https://github.com/user-attachments/assets/95eb15bf-f85e-4a5f-bf47-2b8f323d52d3" alt="Decayed Log" width="200"/> - Decayed Log <img src="https://github.com/user-attachments/assets/b7326bfe-a0d8-4df3-8ccc-f34c17b67b8b" alt="Corrupted Grass Block" width="200"/> - Corrupted Grass Block
 

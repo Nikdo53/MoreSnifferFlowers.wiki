@@ -31,4 +31,41 @@ Each rebrewing also requires 1 additional ingredient (like regular brewing stand
 * **Gunpowder** - adds 1 effect level, increases duration by 5 minutes, converts to a splash potion
 * **Dragons Breath** - adds 1 effect level, increases duration by 5 minutes, converts to a lingering potion
 
+# Beroot Cauldron
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/315ca76e-5051-4e95-b4d3-33e00f92583b" />
+
+added in 6.0
+
+A large cauldron for crafting Beroot Soup, a soup with multiple uses and special potion effects. The cooking process starts by throwing in 1 - 3 cropressed beetroots, depending on how much soup should be made. Next step is throwing in 1 - 8 food ingredients (only vanilla and farmers delight are supported by default, more can be added with a datapack), these ingredients have 5 flavor stats: sour, salty, spicy, sweet and neutral. The final soup will vary based on these stats, the ingredients food/saturation values and the amount of stuff thrown in. The soup gets finalized by stirring the pot by right clicking a few times, then taking the soup out with a regular bowl
+
+### Soup balancing
+Calculations for the resulting soup after all ingredient have been thrown in
+
+Soup food = 6 + average food value
+
+Soup saturation = 7 + average saturation values
+
+Soup item uses = (total food value/ 3f) + (total ingredient count - 4) / 2 (later clamped to 1-6 to prevent weird values)
+
+Cauldron soup amount (how many soup items can you get) = cropressed beetroot count + (ingredients / 4)
+
+Color = purely decorational, based on each items largest flavor, gets averaged when the soup is finished
+
+### Soup effects (flavors)
+Based on how the flavors are mixed, the soup gets 1 or more positive or negative effects.
+
+All flavors get balanced in relation to the neutral flavor, meaning its always considered 100%. aka if you manage to get neutral of 0, all the other flavors that aren't 0 are infinity% (not good)
+
+- The perfect sweet spot for each flavor is 66.6%, resulting in a positive effect of that flavor with an amplifier of 5
+- The minimal threshold is 50%, any flavor with equal or less than that gets ignored
+- The maximum is 75%, anything over gives a negative effect instead, with the amplifier increasing based on how much over 75% it is.
+
+For example, combining tropical fish (salty 80, neutral 60) and a carrot (neutral 80) would make it 80/140 = 57%, resulting in the positive salty effect with an amplifier of 3.
+
+Each flavor can give 1 effect meaning you could potentially have a soup with 4 effects, why not 5? because there is an exception: the neutral effects. These only show up when a soup doesn't have any other effect: The positive one (Well balanced) when the soup had over 120 of total flavor (not counting neutral) and the negative (Bland) otherwise.
+
+## Beroot Cookbook
+A book logging all effects and ingredients the player has tasted. Sorted by flavor.
+
 

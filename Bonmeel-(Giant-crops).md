@@ -40,7 +40,7 @@ and a 0.05% chance for **one** of the following:
 1-4 beetroots
 and a 0.05% chance for **one** of the following:
 * 45.0% - Cropressed Beetroot
-* 22.5% - nothing (reserved for oddity)
+* 22.5% - Flavorful Roots
 * 22.5% - Press Piece
 * 10.0% - Beat Armor Trim
 

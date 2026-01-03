@@ -65,7 +65,7 @@ For example, combining tropical fish (salty 80, neutral 60) and a carrot (neutra
 
 Each flavor can give 1 effect meaning you could potentially have a soup with 4 effects, why not 5? because there is an exception: the neutral effects. These only show up when a soup doesn't have any other effect: The positive one (Well balanced) when the soup had over 120 of total flavor (not counting neutral) and the negative (Bland) otherwise.
 
-## Beroot Cookbook
+### Beroot Cookbook
 A book logging all effects and ingredients the player has tasted. Sorted by flavor.
 
 

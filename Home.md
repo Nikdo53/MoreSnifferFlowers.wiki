@@ -1,8 +1,8 @@
 Welcome to the MoreSnifferFlowers wiki!
 
-MoreSnifferFlowers(MSF) is a minecraft mod focused around adding features to the underwhelming Sniffer mob added in 1.20.
+MoreSnifferFlowers(MSF) is a minecraft mod focused around adding features to the Sniffer mob added in 1.20.
 
-<img src="https://github.com/user-attachments/assets/30a60158-6f15-4daa-b38c-d9ffcf9cb224" alt="1.5 update MSF Title" width="1000"/>
+<img src="https://github.com/Nikdo53/MoreSnifferFlowersFabric/blob/d4fd1774aa8c76e6ff9fd42025dbe43acebac3df/images/SpiceTitleRender.webp" alt="1.5 update MSF Title" width="1000"/>
 
 
 # For contributors

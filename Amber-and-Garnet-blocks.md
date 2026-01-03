@@ -13,7 +13,7 @@ Guaranteed 2-4 Amber Shards(affected by fortune) + one of the following:
 
 * **COMMON (Weight 100):** coal, emerald, stick, amber shard, **dragonfly**
 * **UNCOMMON (Weight 50):** carrot, potato, beetroot seeds, nether wart, wheat seeds
-* **RARE (Weight 25):** snort pottery sherd, belt piece, engine piece, scrap piece, tube piece, press piece, **aroma armor trim**, **ambush banner pattern**
+* **RARE (Weight 25):** snort pottery sherd, belt piece, engine piece, scrap piece, tube piece, press piece, **aroma armor trim**, **ambush banner pattern**, **bobling disc fragment**
 * **VERY RARE (Weight 12):** sniffer egg, torchflower seeds, pitcher pod, dawnberry vine seeds, ambush seeds, caulorflower seeds, dyespria seeds, bonmeelia seeds, bondripia seeds, vivicus sapling
 
 ### Dragonfly
@@ -24,7 +24,7 @@ A common drop from amber, can be thrown, gives 6s of levitation on hit.
 
 Guaranteed 2-4 Garnet Shards(affected by fortune) + one of the following:
 
-* **COMMON (Weight 100):** raw copper, emerald, raw iron, garnet shard, raw gold
-* **UNCOMMON (Weight 50):** iron ingot, gold ingot, diamond, netherite scrap
-* **RARE (Weight 25):**  iron block, totem of undying, corrupted sapling, **carnage armor trim**, **evil banner pattern**
-* **VERY RARE (Weight 12):** sniffer egg, wither skeleton skull, netherite ingot, diamond block, heavy core
+* **COMMON (Weight 100):** experience bottle, raw copper, emerald, raw iron, garnet shard, raw gold
+* **UNCOMMON (Weight 50):** bobling disc fragment, golden carrot, lapiz lazuli, iron ingot, gold ingot, diamond
+* **RARE (Weight 25):**  glden apple, totem of undying, corrupted sapling, **carnage armor trim**, **evil banner pattern**, netherite scrap
+* **VERY RARE (Weight 12):** enchanted golden apple, iron block, sniffer egg, wither skeleton skull, netherite ingot, diamond block, heavy core
